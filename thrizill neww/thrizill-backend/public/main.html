@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Between the Lines - A Slow-Burn Love Story Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="flying-hearts" id="heartsContainer"></div>
+    <div class="nav-container">
+        <div class="nav-dots" id="navigation"></div>
+    </div>
+    <div class="container">
+        <div class="chapter" id="chapter-0">
+            <div class="chapter-header">
+                <h1 class="chapter-title">Leave a whisper.<br>Find a heart.</h1>
+                <p class="chapter-subtitle">A Slow-Burn Love Story Game ✨</p>
+                <p class="chapter-description">
+                    Where anonymous hearts meet through gentle words and shared dreams. 
+                    Your journey begins with a single whisper in the digital wind.
+                </p>
+            </div>
+           <div class="magic-card">
+    <form id="login-form" class="form">
+        <h3 style="text-align: center; color: #bd93f9; font-size: 22px; margin-bottom: 25px;">Welcome Back</h3>
+        <div id="login-error" class="error-message" style="color: #ff6b9d; text-align: center; margin-bottom: 15px;"></div>
+        <div class="input-group">
+            <input type="text" id="login-username" class="input-field" placeholder="Enter your username..." required>
+        </div>
+        <div class="input-group">
+            <input type="password" id="login-password" class="input-field" placeholder="Enter your password..." required>
+        </div>
+        <div style="text-align: center; margin-top: 25px;">
+            <button type="submit" class="btn-primary">✨ Login to Your World</button>
+            <p style="margin-top: 15px;">Don't have an account? <a href="#" id="show-register-link">Register here</a></p>
+        </div>
+    </form>
+
+   <form id="register-form" class="form" style="display: none;">
+    <h3 style="text-align: center; color: #bd93f9; font-size: 22px; margin-bottom: 25px;">Create Your Account</h3>
+    <div id="register-error" class="error-message" style="color: #ff6b9d; text-align: center; margin-bottom: 15px;"></div>
+    
+    <div class="input-group">
+        <input type="text" id="register-username" class="input-field" placeholder="Choose a username..." required>
+    </div>
+    <div class="input-group">
+        <input type="password" id="register-password" class="input-field" placeholder="Choose a password..." required>
+    </div>
+
+    <div class="input-group">
+        <div class="gender-selector" style="display: flex; justify-content: center; gap: 20px; margin: 15px 0;">
+            <label style="cursor: pointer;">
+                <input type="radio" name="gender" value="male" required> Male
+            </label>
+            <label style="cursor: pointer;">
+                <input type="radio" name="gender" value="female" required> Female
+            </label>
+        </div>
+    </div>
+
+    <div class="input-group">
+        <label style="display: block; text-align: center; margin-bottom: 8px; font-size: 14px; color: rgba(255, 255, 255, 0.7);">Your Birthday:</label>
+        <input type="date" id="register-dob" class="input-field" required>
+    </div>
+    <div class="input-group">
+        <input type="text" id="register-interests" class="input-field" placeholder="Your interests (e.g., music, art, hiking)">
+        <p style="color: rgba(255, 255, 255, 0.7); font-size: 12px; text-align: center; margin-top: 5px;">
+            Separate interests with a comma
+        </p>
+    </div>
+    <div class="input-group">
+        <button type="button" id="get-location-btn" class="btn-secondary">📍 Get My Location</button>
+        <p id="location-status" style="color: #bd93f9; font-size: 14px; text-align: center; margin-top: 8px;"></p>
+    </div>
+
+    <div style="text-align: center; margin-top: 25px;">
+        <button type="submit" class="btn-primary">✨ Start Your Whisper Journey</button>
+        <p style="margin-top: 15px;">Already have an account? <a href="#" id="show-login-link">Login here</a></p>
+    </div>
+</form>
+</div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

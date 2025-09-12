@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chapter 4: Time Capsule - Between the Lines</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="flying-hearts" id="heartsContainer"></div>
+    <div class="nav-container">
+        <div class="nav-dots" id="navigation"></div>
+    </div>
+    <div class="container">
+        <div class="chapter" id="chapter-4">
+            <div class="chapter-header">
+                <h1 class="chapter-title">Time Capsule</h1>
+                <p class="chapter-subtitle">"Seeds for Tomorrow"</p>
+                <p class="chapter-description">
+                    Create messages sealed in time, to be delivered when hearts are ready. 
+                    Plant seeds of anticipation that will bloom in perfect moments.
+                </p>
+            </div>
+            <div class="interactive-grid">
+                <div class="magic-card">
+                    <h3 style="color: #bd93f9; text-align: center; margin-bottom: 18px;">⏰ Create Time Capsule</h3>
+                    <div class="input-group">
+                        <textarea class="input-field textarea-field" placeholder="Write a message for the future..." id="timeCapsuleMessage"></textarea>
+                    </div>
+                    <div class="input-group">
+                        <select class="input-field">
+                            <option>Deliver in 1 week</option>
+                            <option>Deliver in 2 weeks</option>
+                            <option>Deliver in 1 month</option>
+                            <option>Deliver in 3 months</option>
+                        </select>
+                    </div>
+                    <div style="text-align: center;">
+                        <button class="btn-primary" onclick="createTimeCapsule()">🏺 Seal Time Capsule</button>
+                    </div>
+                </div>
+                <div class="magic-card">
+                    <h3 style="color: #bd93f9; text-align: center; margin-bottom: 18px;">📬 Received Capsules</h3>
+                    <div class="story-timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content">
+                                <h4>From: MysteriousHeart</h4>
+                                <p style="color: rgba(255, 255, 255, 0.8);">Sealed 2 weeks ago • Opens tomorrow</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content">
+                                <h4>From: WhisperingWind</h4>
+                                <p style="color: rgba(255, 255, 255, 0.8);">Sealed 1 month ago • Ready to open!</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div style="text-align: center;">
+                        <button class="btn-secondary" onclick="openTimeCapsule()">📖 Open Ready Capsule</button>
+                    </div>
+                </div>
+            </div>
+            <div style="text-align: center; margin-top: 35px;">
+                <button class="btn-primary" onclick="nextChapter()">Continue to Compatibility Check →</button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
