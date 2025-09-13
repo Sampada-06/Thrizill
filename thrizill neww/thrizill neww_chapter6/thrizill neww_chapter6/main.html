@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Between the Lines - A Slow-Burn Love Story Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="flying-hearts" id="heartsContainer"></div>
+    <div class="nav-container">
+        <div class="nav-dots" id="navigation"></div>
+    </div>
+    <div class="container">
+        <div class="chapter" id="chapter-0">
+            <div class="chapter-header">
+                <h1 class="chapter-title">Leave a whisper.<br>Find a heart.</h1>
+                <p class="chapter-subtitle">A Slow-Burn Love Story Game ✨</p>
+                <p class="chapter-description">
+                    Where anonymous hearts meet through gentle words and shared dreams. 
+                    Your journey begins with a single whisper in the digital wind.
+                </p>
+            </div>
+            <div class="magic-card">
+                <div class="input-group">
+                    <input type="text" class="input-field" placeholder="Enter your nickname..." maxlength="20" id="nickname">
+                    <p style="color: rgba(255, 255, 255, 0.7); font-size: 14px; text-align: center; margin-top: 8px;">
+                        This keeps you anonymous while adding a personal touch
+                    </p>
+                </div>
+                <h3 style="text-align: center; color: #bd93f9; font-size: 22px; margin-bottom: 25px;">How are you feeling today?</h3>
+                <div class="mood-selector" id="moodSelector">
+                    <div class="mood-option" data-mood="happy"><span class="mood-emoji">😊</span><span class="mood-label">Happy</span></div>
+                    <div class="mood-option" data-mood="hopeful"><span class="mood-emoji">⭐</span><span class="mood-label">Hopeful</span></div>
+                    <div class="mood-option" data-mood="shy"><span class="mood-emoji">🙈</span><span class="mood-label">Shy</span></div>
+                    <div class="mood-option" data-mood="curious"><span class="mood-emoji">🔍</span><span class="mood-label">Curious</span></div>
+                </div>
+                <div style="text-align: center; margin-top: 25px;">
+                    <button class="btn-primary" onclick="startJourney()">✨ Start Your Whisper Journey</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

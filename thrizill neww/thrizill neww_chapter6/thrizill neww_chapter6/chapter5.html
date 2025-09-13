@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chapter 5: Compatibility - Between the Lines</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="flying-hearts" id="heartsContainer"></div>
+    <div class="nav-container">
+        <div class="nav-dots" id="navigation"></div>
+    </div>
+    <div class="container">
+        <div class="chapter" id="chapter-5">
+            <div class="chapter-header">
+                <h1 class="chapter-title">Compatibility Checkpoint</h1>
+                <p class="chapter-subtitle">"The Heart's Mirror"</p>
+                <p class="chapter-description">
+                    Discover the depths of your connection through gentle questions and intuitive games. 
+                    See how your hearts align beyond the surface.
+                </p>
+            </div>
+            <div class="magic-card">
+                <div class="compatibility-meter">
+                    <div class="compatibility-score" id="compatibilityScore">87%</div>
+                    <p style="text-align: center; color: rgba(255, 255, 255, 0.8); margin-bottom: 18px;">
+                        Connection Strength
+                    </p>
+                    <div class="progress-container">
+                        <div class="progress-bar" style="width: 87%"></div>
+                    </div>
+                </div>
+                <h3 style="color: #bd93f9; margin-bottom: 18px;">💭 Deep Connection Questions</h3>
+                <div class="interactive-item" style="text-align: left; margin-bottom: 18px;">
+                    <h4 style="color: #ff6b9d; margin-bottom: 8px;">How do you handle conflict in relationships?</h4>
+                    <div class="input-group">
+                        <textarea class="input-field" placeholder="Share your approach..." style="min-height: 70px;"></textarea>
+                    </div>
+                </div>
+                <div class="interactive-item" style="text-align: left; margin-bottom: 18px;">
+                    <h4 style="color: #ff6b9d; margin-bottom: 8px;">What's your love language?</h4>
+                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(60px, 1fr)); gap: 8px; margin-top: 12px;">
+                        <div class="mood-option" style="padding: 12px 8px; min-height: auto;"><span class="mood-emoji" style="font-size: 20px;">🤗</span><span class="mood-label" style="font-size: 11px;">Touch</span></div>
+                        <div class="mood-option" style="padding: 12px 8px; min-height: auto;"><span class="mood-emoji" style="font-size: 20px;">💬</span><span class="mood-label" style="font-size: 11px;">Words</span></div>
+                        <div class="mood-option" style="padding: 12px 8px; min-height: auto;"><span class="mood-emoji" style="font-size: 20px;">⏰</span><span class="mood-label" style="font-size: 11px;">Time</span></div>
+                        <div class="mood-option" style="padding: 12px 8px; min-height: auto;"><span class="mood-emoji" style="font-size: 20px;">🎁</span><span class="mood-label" style="font-size: 11px;">Gifts</span></div>
+                        <div class="mood-option" style="padding: 12px 8px; min-height: auto;"><span class="mood-emoji" style="font-size: 20px;">🤝</span><span class="mood-label" style="font-size: 11px;">Acts</span></div>
+                    </div>
+                </div>
+                <div style="text-align: center; margin-top: 25px;">
+                    <button class="btn-primary" onclick="submitCompatibility()">✨ Calculate Compatibility</button>
+                    <button class="btn-secondary" onclick="nextChapter()">Continue Journey →</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
